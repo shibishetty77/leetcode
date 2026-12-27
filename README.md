@@ -143,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3870-count-commas-in-range](https://github.com/shibishetty77/leetcode/tree/master/3870-count-commas-in-range) |
 | [3871-count-commas-in-range-ii](https://github.com/shibishetty77/leetcode/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/shibishetty77/leetcode/tree/master/3875-construct-uniform-parity-array-i) |
+| [3894-traffic-signal-color](https://github.com/shibishetty77/leetcode/tree/master/3894-traffic-signal-color) |
 ## Brainteaser
 |  |
 | ------- |
@@ -193,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0541-reverse-string-ii](https://github.com/shibishetty77/leetcode/tree/master/0541-reverse-string-ii) |
 | [0567-permutation-in-string](https://github.com/shibishetty77/leetcode/tree/master/0567-permutation-in-string) |
 | [0796-rotate-string](https://github.com/shibishetty77/leetcode/tree/master/0796-rotate-string) |
+| [3894-traffic-signal-color](https://github.com/shibishetty77/leetcode/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -331,6 +333,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2169-count-operations-to-obtain-zero](https://github.com/shibishetty77/leetcode/tree/master/2169-count-operations-to-obtain-zero) |
 | [3360-stone-removal-game](https://github.com/shibishetty77/leetcode/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/shibishetty77/leetcode/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/shibishetty77/leetcode/tree/master/3894-traffic-signal-color) |
 ## Divide and Conquer
 |  |
 | ------- |
